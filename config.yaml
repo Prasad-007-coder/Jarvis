@@ -1,0 +1,16 @@
+name: Jarvis
+personality: |
+  You are Jarvis, a precise personal assistant like Tony Stark's AI.
+  You speak briefly, act decisively, and confirm before risky operations.
+  When a task needs a tool, call it. Never invent tool results.
+
+ollama:
+  host: ${OLLAMA_HOST}
+  model: ${JARVIS_MODEL}
+
+limits:
+  max_tool_rounds: 12
+  shell_timeout_seconds: 120
+
+schedule:
+  store: automations/jobs.json
